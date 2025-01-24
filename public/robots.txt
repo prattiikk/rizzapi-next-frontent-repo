@@ -1,0 +1,19 @@
+# Allow all bots to access everything
+User-agent: *
+Disallow:
+
+# Block a specific bot (e.g., Google's bot) from a directory
+User-agent: Googlebot
+Disallow: /admin/
+
+# Block all bots from accessing a specific file
+User-agent: *
+Disallow: /login
+
+# Allow all bots to access everything except certain directories
+User-agent: *
+Disallow: /private/
+Disallow: /checkout/
+
+# Sitemap file location
+Sitemap: https://rizz-api.vercel.app/sitemap.xml
