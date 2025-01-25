@@ -156,14 +156,23 @@ We now offer two versions of our API to suit your needs:
 2. Serverless API Endpoints for enhanced scalability and simplicity.
 
 To get started, simply follow these steps:
-1. Use the base URL: https://rizzapi.vercel.app/ for the standard version or https://rizzapi-serverless.vercel.app/ for the serverless version.
+1. Use the base URL: https://rizzapi.vercel.app/ for the standard version or https://o1swy96l80.execute-api.ap-south-1.amazonaws.com/api/ for the serverless version.
 2. Explore our different endpoints designed for various pickup line functionalities.
 3. Make your first request and see the magic unfold!
 
 Example of a simple request to fetch a random pickup line:
+
+standard version:
 \`\`\`
 curl https://rizzapi.vercel.app/random
 \`\`\`
+
+serverless version:
+\`\`\`
+curl https://o1swy96l80.execute-api.ap-south-1.amazonaws.com/api/random
+\`\`\`
+
+please note : 
 
 This is a hobby project, and while we strive for inclusivity and humor, if you encounter anything offensive or inappropriate, please reach out to us, and we will address it promptly. If you find this project funny or impressive, consider helping me out with a job referral or anything that can help advance my career. It would mean the world to me!`,
     },
@@ -217,6 +226,10 @@ This is a hobby project, and while we strive for inclusivity and humor, if you e
    \`\`\`
    GET https://o1swy96l80.execute-api.ap-south-1.amazonaws.com/api/list?page=2&perPage=15
    \`\`\`
+   
+   query parameters:
+    - page (optional): The page number to retrieve. Defaults to 1.
+    - perPage (optional): The number of pickup lines per page. Defaults to 20.
 
 3. GET /category/:category: paginated list of pickup lines based on categories.
    - Example usage:
@@ -224,17 +237,27 @@ This is a hobby project, and while we strive for inclusivity and humor, if you e
    GET https://o1swy96l80.execute-api.ap-south-1.amazonaws.com/api/category?category=Flirty&page=1&perPage=20
    \`\`\`
 
+   query parameters:
+    - page (optional): The page number to retrieve. Defaults to 1.
+    - perPage (optional): The number of pickup lines per page. Defaults to 20.
+
+
 4. GET /random/text: Fetch a random pickup line in textual format.
    - Example usage:
    \`\`\`
    GET https://o1swy96l80.execute-api.ap-south-1.amazonaws.com/api/text
    \`\`\`
 
+
 5. GET /search?term=abc: Fetch paginated list of lines that has sepcified term in them.
    - Example usage:
    \`\`\`
    GET https://o1swy96l80.execute-api.ap-south-1.amazonaws.com/api/search?term=love
    \`\`\`
+
+   query parameters:
+    - page (optional): The page number to retrieve. Defaults to 1.
+    - perPage (optional): The number of pickup lines per page. Defaults to 20.
 
    
         `,

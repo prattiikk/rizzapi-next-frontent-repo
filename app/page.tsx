@@ -84,21 +84,14 @@ export default function Component() {
           </div>
           {/* Description */}
           <p className="text-muted-foreground text-gray-700 dark:text-gray-300 text-sm font-mono leading-relaxed text-justify max-w-[600px] mx-auto">
-            Rizz API is a fun, totally free API that delivers the perfect pickup
-            lines for any situation. Built by a smooth operator with a knack for
-            clever one-liners, it&apos;s here to help you find that ideal line—whether
-            you&apos;re breaking the ice, adding a playful touch to your app, or just
-            looking for a laugh. From smooth and witty to flat-out funny, we&apos;ve
-            got every kind of line ready for you. There&apos;s a small rate limit to
-            keep things running smoothly, but otherwise, it&apos;s open for everyone to
-            use and enjoy!
+            Rizz API is a free and fun API service that offers both standard and serverless versions, delivering the perfect pickup lines for any occasion. Whether you’re building a chatbot, adding humor to your app, creating a social media bot, or simply looking for a laugh, the API has you covered. From smooth and witty to downright hilarious, there’s a line for every vibe. With endpoints for fetching random lines, filtering by categories, or searching specific terms, it’s versatile and easy to integrate into any project. While there’s a small rate limit to keep things running smoothly, the API is open for everyone to use and enjoy!
           </p>
 
           {/* Call to Action */}
           <div className="flex justify-center pt-4">
             <Link href="/docs">
-              <Button size="lg" className="font-medium font-mono dark:bg-slate-500 dark:text-white">
-                View Documentation
+              <Button size="lg" className="font-medium font-mono dark:bg-white dark:text-black dark:opacity-70">
+                Docs
               </Button>
             </Link>
           </div>
